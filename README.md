@@ -1,0 +1,1 @@
+# smarttrend-store
